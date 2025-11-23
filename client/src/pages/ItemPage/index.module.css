@@ -1,0 +1,8 @@
+.imageWrap {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.imageWrap :global(.ant-image-mask) {
+  border-radius: 8px;
+}
